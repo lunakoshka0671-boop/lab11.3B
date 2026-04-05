@@ -1,0 +1,40 @@
+# Visual Studio temporary files
+.vs/
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+
+# Compiled files
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.pdb
+
+# Precompiled headers
+*.pch
+ipch/
+
+# Logs
+*.log
+
+# Visual Studio user files
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+
+# Test results
+TestResults/
+
+# Cache
+*.cache
+*.tlog
+
+# IntelliSense
+*.ipch
